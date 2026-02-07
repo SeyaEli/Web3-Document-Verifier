@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web3DocumentVerifier", "Web3DocumentVerifier.csproj", "{5F132083-430A-51EA-8047-343B38CF7F97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F132083-430A-51EA-8047-343B38CF7F97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F132083-430A-51EA-8047-343B38CF7F97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F132083-430A-51EA-8047-343B38CF7F97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F132083-430A-51EA-8047-343B38CF7F97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41681197-AA04-4916-8F96-D323E7A684F7}
+	EndGlobalSection
+EndGlobal
